@@ -101,8 +101,7 @@ jupyter notebook
 
 ## Credits
 
-Group 3, CSEC 559: Farida Emam, Lana Al Tajer, Nadeen Ahmad, Farkh Leka Hashimy, Sara Zako.
-Repository maintained by **[Your Name]**. Licensed under the [MIT License](LICENSE).
+Repository maintained by Nadeen Ahmad. Licensed under the [MIT License](LICENSE).
 
 ## References
 
