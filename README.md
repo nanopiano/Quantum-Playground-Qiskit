@@ -8,8 +8,6 @@ Three foundational quantum algorithms, implemented from scratch in **Qiskit**, v
 
 Every notebook is committed **with its outputs**, so you can read the full results on GitHub without running anything.
 
-> Built for *CSEC 559 – Quantum Computing for Cybersecurity* (RIT Dubai, Spring 2026), Group 3.
-
 ---
 
 ## Results at a glance
@@ -107,4 +105,3 @@ Repository maintained by Nadeen Ahmad. Licensed under the [MIT License](LICENSE)
 
 - IBM Quantum Learning, *Grover's algorithm*: https://quantum.cloud.ibm.com/learning/en/modules/computer-science/grovers
 - N. Jadhav, *Understanding Superdense Coding*, Geek Culture, 2021.
-- W. Almobaideen, *QC – Ch3*, lecture slides, RIT, Spring 2026.
